@@ -39,7 +39,7 @@ img: ":about.jpg"
 ## Professional Experience
 - **Assistant Research Scientist, National Cancer Center / Cancer Hospital, Chinese Academy of Medical Sciences, 2025-present**
   - Department: State Key Laboratory of Molecular Oncology
-  - Advisor: [Prof. Zhihua Liu](https://yzbss.pumc.edu.cn/basicinfo/tutorinfo/tutordetail/J2009041277) and [Prof. Yun Zhang](https://yzbss.pumc.edu.cn/basicinfo/tutorinfo/tutordetail/J2022040009)
+  - Advisor:  [Prof. Yun Zhang](https://yzbss.pumc.edu.cn/basicinfo/tutorinfo/tutordetail/J2022040009) and [Prof. Zhihua Liu](https://yzbss.pumc.edu.cn/basicinfo/tutorinfo/tutordetail/J2009041277)
   - Research focus: tumor heterogeneity, spatial omics, tumor microenvironment, cancer immunotherapy
 
 ## Education
@@ -53,6 +53,7 @@ img: ":about.jpg"
   - Academic advisor: [Prof. Chengran Xu](http://www.cls.edu.cn/info/1263/1074.htm)
 
 ## Funding
+- `Young Scientists Fund (C)`, National Natural Science Foundation of China. *2026-2029*
 - `Young Scientists Fund of BNSF`, Beijing Natural Science Foundation. *2025-2027*
 - `Doctoral Student Program of the Young S&T Talents Cultivation Project`, China Association for Science and Technology, *2024-2025*
 
