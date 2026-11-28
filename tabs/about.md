@@ -53,6 +53,7 @@ img: ":about.jpg"
   - Academic advisor: [Prof. Chengran Xu](http://www.cls.edu.cn/info/1263/1074.htm)
 
 ## Funding
+- `Non-profit Central Research Institute Fund`, Chinese Academy of Medical Sciences. *2026-2029*
 - `Young Scientists Fund (C)`, National Natural Science Foundation of China. *2026-2029*
 - `Young Scientists Fund of BNSF`, Beijing Natural Science Foundation. *2025-2027*
 - `Doctoral Student Program of the Young S&T Talents Cultivation Project`, China Association for Science and Technology, *2024-2025*
